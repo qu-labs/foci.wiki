@@ -1,0 +1,19 @@
+- [ ] Regenesis (Church and Regis, 2012)
+- [ ] Principles of Information Systems (Stair et al., 2018)
+- [ ] Aspects of Molecular Computing (Jonoska et al., 2009)
+- [ ] Understanding Information: From the Big Bang to Big Data (Schuster, 2017)
+- [ ] DNA Computing (6th workshop, 2000)
+- [ ] DNA Computing (7th workshop, 2001)
+- [ ] DNA Computing (8th workshop, 2002)
+- [ ] DNA Computing (9th workshop, 2003)
+- [ ] DNA Computing (10th workshop, 2004)
+- [ ] DNA Computing (11th workshop, 2005)
+- [ ] DNA Computing (12th workshop, 2006)
+- [ ] DNA Computing (13th workshop, 2007)
+- [ ] DNA Computing (14th workshop, 2008)
+- [ ] DNA Computing (15th workshop, 2009)
+- [ ] DNA Computing (16th workshop, 2010)
+- [ ] DNA Computing (17th workshop, 2011)
+
+##
+- [ ] [Discover](https://blogs.discovermagazine.com/d-brief/2016/04/08/dna-data-storage/), 2016
