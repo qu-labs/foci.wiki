@@ -15,5 +15,7 @@
 - [ ] DNA Computing (16th workshop, 2010)
 - [ ] DNA Computing (17th workshop, 2011)
 
-##
+## ...
+
 - [ ] [Discover](https://blogs.discovermagazine.com/d-brief/2016/04/08/dna-data-storage/), 2016
+- https://scholar.google.com/scholar?hl=en&as_sdt=0%2C39&q=%22dna+data+storage%22&btnG=
