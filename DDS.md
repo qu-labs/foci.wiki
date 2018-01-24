@@ -19,3 +19,9 @@
 
 - [ ] [Discover](https://blogs.discovermagazine.com/d-brief/2016/04/08/dna-data-storage/), 2016
 - https://scholar.google.com/scholar?hl=en&as_sdt=0%2C39&q=%22dna+data+storage%22&btnG=
+
+---
+
+## 18⠶Jan
+
+- [ ] https://carteblanche.dstv.com/nick-goldmans-dna-storage-idea/
