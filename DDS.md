@@ -25,3 +25,4 @@
 ## 18⠶Jan
 
 - [ ] https://carteblanche.dstv.com/nick-goldmans-dna-storage-idea/
+- [ ] https://motherboard.vice.com/en_us/article/7xe3dx/dna-storage-bitcoin-mystery-puzzle
