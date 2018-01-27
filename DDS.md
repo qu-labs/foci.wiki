@@ -29,3 +29,4 @@ step 1 - pubmed...
 - [ ] https://carteblanche.dstv.com/nick-goldmans-dna-storage-idea/
 - [ ] https://motherboard.vice.com/en_us/article/7xe3dx/dna-storage-bitcoin-mystery-puzzle
 - [ ] https://www.wired.com/story/darpa-wants-to-build-an-image-search-engine-out-of-dna/
+- [ ] https://www.washington.edu/news/2018/01/24/memoriesindna-project/
