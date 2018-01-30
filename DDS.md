@@ -27,6 +27,10 @@ step 1 - pubmed...
 ## 18⠶Jan
 
 - [x] https://www.genomeweb.com/sequencing/roswell-biotechnologies-harnesses-molecular-electronics-chip-based-dna-sequencing
+- [ ] https://www.google.co.uk/search?q=roswell%20molecular%20electronics&tbm=nws&tbs=ar:1&cad=h
+  - `TODO:` check for in BTS schedule [qu::conf::BTS2018]
+    - [x] https://www.prnewswire.com/news-releases/roswell-biotechnologies-to-present-at-the-biotech-showcase-2018-conference-300574802.html
+  - [ ] http://www.roswellbiotech.com/
 - [ ] https://carteblanche.dstv.com/nick-goldmans-dna-storage-idea/
 - [ ] https://motherboard.vice.com/en_us/article/7xe3dx/dna-storage-bitcoin-mystery-puzzle
 - [ ] https://www.wired.com/story/darpa-wants-to-build-an-image-search-engine-out-of-dna/
