@@ -26,6 +26,7 @@ step 1 - pubmed...
 
 ## 18⠶Jan
 
+- [x] https://www.genomeweb.com/sequencing/roswell-biotechnologies-harnesses-molecular-electronics-chip-based-dna-sequencing
 - [ ] https://carteblanche.dstv.com/nick-goldmans-dna-storage-idea/
 - [ ] https://motherboard.vice.com/en_us/article/7xe3dx/dna-storage-bitcoin-mystery-puzzle
 - [ ] https://www.wired.com/story/darpa-wants-to-build-an-image-search-engine-out-of-dna/
