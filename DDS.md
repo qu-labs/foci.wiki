@@ -26,13 +26,21 @@ step 1 - pubmed...
 
 ## 18⠶Jan
 
-- [x] https://www.genomeweb.com/sequencing/roswell-biotechnologies-harnesses-molecular-electronics-chip-based-dna-sequencing
-- [ ] https://www.google.co.uk/search?q=roswell%20molecular%20electronics&tbm=nws&tbs=ar:1&cad=h
-  - `TODO:` check for in BTS schedule [qu::conf::BTS2018]
-    - [x] https://www.prnewswire.com/news-releases/roswell-biotechnologies-to-present-at-the-biotech-showcase-2018-conference-300574802.html
-  - [ ] http://www.roswellbiotech.com/
-- [ ] https://carteblanche.dstv.com/nick-goldmans-dna-storage-idea/
 - [ ] https://motherboard.vice.com/en_us/article/7xe3dx/dna-storage-bitcoin-mystery-puzzle
+- [ ] https://cointelegraph.com/news/phd-student-wins-1-bitcoin-for-cracking-dna-code-challenge
+
+---
+
+- [ ] https://carteblanche.dstv.com/nick-goldmans-dna-storage-idea/
 - [ ] https://www.wired.com/story/darpa-wants-to-build-an-image-search-engine-out-of-dna/
 - [ ] https://www.washington.edu/news/2018/01/24/memoriesindna-project/
   - via https://twitter.com/ChauceBoss/status/956373358668468224
+- [ ] https://www.networkworld.com/article/3251071/storage/data-could-one-day-be-stored-on-molecules.html
+- [ ] https://www.technologyreview.com/s/610071/storing-data-in-dna-is-a-lot-easier-than-getting-it-back-out/
+- [ ] https://geneticliteracyproject.org/2018/01/23/looming-storage-crisis-will-keep-dna-data/
+- [ ] https://nakedsecurity.sophos.com/2018/01/25/bitcoins-stored-in-dna-when-truth-is-stranger-than-fiction/
+- [ ] https://spectrum.ieee.org/nanoclast/computing/hardware/test-tube-hard-drives-compute-with-chemicals
+- [ ] https://spectrum.ieee.org/the-human-os/biomedical/devices/microsoft-sets-dna-datastorage-record
+- [ ] https://spectrum.ieee.org/the-human-os/computing/software/researchers-embed-malicious-code-into-dna-to-hack-dna-sequencing-softwarehttps://spectrum.ieee.org/the-human-os/computing/software/researchers-embed-malicious-code-into-dna-to-hack-dna-sequencing-software
+- [ ] https://spectrum.ieee.org/biomedical/devices/biocomputer-and-memory-built-inside-living-bacteria
+- [ ] http://www.manchester.ac.uk/discover/news/libraries-of-the-future/
