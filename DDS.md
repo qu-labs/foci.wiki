@@ -44,3 +44,11 @@ step 1 - pubmed...
 - [ ] https://spectrum.ieee.org/the-human-os/computing/software/researchers-embed-malicious-code-into-dna-to-hack-dna-sequencing-softwarehttps://spectrum.ieee.org/the-human-os/computing/software/researchers-embed-malicious-code-into-dna-to-hack-dna-sequencing-software
 - [ ] https://spectrum.ieee.org/biomedical/devices/biocomputer-and-memory-built-inside-living-bacteria
 - [ ] http://www.manchester.ac.uk/discover/news/libraries-of-the-future/
+
+## 18⠶Feb
+
+### 11
+
+- [x] [`tw`](https://twitter.com/carlzimmer/status/956245688374964224) Carl Zimmer: "Peak 2018 already?"
+- [ ] IARPA: [Molecular Information Storage (MIST)](https://www.iarpa.gov/index.php/research-programs/mist)
+  - [`tw`]()
